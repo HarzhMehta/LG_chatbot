@@ -1,0 +1,1 @@
+This html file is containing content of QnA from discord upto Robotic Arm Gesture Control for Liquid Galaxy -- from LG WIKI Website Navbar (in sqeuence)
